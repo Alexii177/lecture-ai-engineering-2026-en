@@ -27,7 +27,36 @@ server = MCPServer(
 # Expose the same function as in Lecture 03 as an MCP tool. Its docstring and type hints become the description
 server.tool()(tools.search_glossary)
 
-# TODO(Basic homework): expose get_lecture_summary as well
+server.tool()(tools.get_lecture_summary)
+
+
+@server.tool()
+def make_quiz(lecture: int) -> str:
+    """Create one glossary-based review question and answer for a lecture.
+
+    Supply the lecture number as an integer. If no glossary entries cover
+    that lecture, return an explanation and the available lecture numbers.
+    """
+    import json
+
+    entries = tools.load_glossary()
+    available = sorted({int(entry["lecture"]) for entry in entries})
+    matches = [entry for entry in entries if int(entry["lecture"]) == lecture]
+    if not matches:
+        return (
+            f"No quiz is available for Lecture {lecture}. "
+            "Available lecture numbers: "
+            + ", ".join(str(number) for number in available)
+            + ". Please choose one of these."
+        )
+
+    entry = matches[0]
+    return json.dumps({
+        "lecture": lecture,
+        "question": f"What does {entry['term']} mean?",
+        "answer": entry["definition"],
+    }, ensure_ascii=False)
+
 
 
 def main() -> None:

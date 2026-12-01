@@ -1,0 +1,10 @@
+error: Request failed after 3 retries in 50.7s
+  cause: Failed to fetch: https://pypi.org/simple/mcp-server-fetch/
+  cause: error sending request for url (https://pypi.org/simple/mcp-server-fetch/)
+  cause: client error (Connect)
+  cause: operation timed out
+[server] glossary: starting with command (uv run python -m app.mcp_server)
+[server] fetch: starting with command (uvx mcp-server-fetch==2026.11.11 --no-readability-js)
+[server] aws: connecting to URL (https://knowledge-mcp.global.api.aws)
+Could not connect to an MCP server: Connection closed
+Check the command or URL for that server in app/mcp_servers.json.

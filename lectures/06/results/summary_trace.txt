@@ -1,0 +1,28 @@
+[server] glossary: starting with command (uv run python -m app.mcp_server)
+[server] aws: connecting to URL (https://knowledge-mcp.global.api.aws)
+[model] gemini-3.5-flash-lite
+[tools] MCP servers (app/mcp_servers.json)
+In Lecture 2, we cover **Fine-Tuning and LoRA**. Here is a summary of what you will learn and try:
+
+### Key Points
+1. **Pretraining and Fine-Tuning**: Understand the distinction between general pretraining and fine-tuning a model for specific tasks, and learn when fine-tuning is appropriate versus when external data or tools are preferred.
+2. **Supervised Fine-Tuning (SFT)**: Learn how training on input-output pairs shapes model behavior, and how data quality and formatting affect outcomes.
+3. **PEFT and LoRA (Low-Rank Adaptation)**: Explore how training small low-rank matrices instead of all model parameters dramatically reduces GPU memory and storage requirements. Key hyperparameters include rank $r$, learning rate, and epochs.
+4. **QLoRA**: Understand how 4-bit quantization combined with LoRA adapters reduces memory usage further, alongside trade-offs like quantization error and training speed.
+5. **Overfitting**: Learn how to monitor validation performance to prevent overfitting.
+
+### Homework / Exercise Approach & Hints
+- **Hands-on practice**: You will use Google Colab to train a small model (such as `Qwen3.5-0.8B`) on fictional FAQ data.
+- **Evaluation**: Compare output format compliance (e.g., JSON structure) and content accuracy both before and after training.
+- **Tip for success**: Pay close attention to how training successfully teaches formatting rules and styles, but remember that it doesn't automatically substitute for logical reasoning on topics outside your training dataset!
+
+Lecture 2
+
+--- trace ---
+[tool call]   glossary_get_lecture_summary({'lecture': 2})
+[tool return] glossary_get_lecture_summary -> # Lecture 02 Fine-Tuning and LoRA
+
+## Aims
+
+- Understand the difference between pretraining and fine-tuning, and when fi…
+[usage] input 5,334 tokens / output 352 tokens / model responses 2
