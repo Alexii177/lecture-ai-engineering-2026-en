@@ -1,0 +1,13 @@
+[server] glossary: starting with command (uv run python -m app.mcp_server)
+[server] aws: connecting to URL (https://knowledge-mcp.global.api.aws)
+[model] gemini-3.5-flash-lite
+[tools] MCP servers (app/mcp_servers.json)
+Amazon S3 versioning is a bucket-level feature that preserves, retrieves, and restores every version of every object to protect against unintended overwrites or accidental deletions.
+When enabled, it assigns unique version IDs to all modifications and inserts a delete marker instead of permanently removing deleted objects.
+
+Lecture 1
+
+--- trace ---
+[tool call]   aws_aws___search_documentation({'topics': ['general'], 'search_phrase': 'Amazon S3 versioning overview'})
+[tool return] aws_aws___search_documentation -> {'content': {'result': [{'rank_order': 1, 'title': 'Amazon S3 FAQs', 'context': '#### What is Versioning?\n\nVersioning …
+[usage] input 5,631 tokens / output 95 tokens / model responses 2

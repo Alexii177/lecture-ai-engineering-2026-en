@@ -1,0 +1,17 @@
+[server] glossary: starting with command (uv run python -m app.mcp_server)
+[server] aws: connecting to URL (https://knowledge-mcp.global.api.aws)
+[model] gemini-3.5-flash-lite
+[tools] MCP servers (app/mcp_servers.json)
+Here is a review question for Lecture 2 based on the course glossary:
+
+**Question:** What does Pretraining mean?
+**Answer:** The initial stage of training a model to predict the next token using large amounts of general-purpose text. Much of its language knowledge and general common sense is acquired here.
+
+**Hint for your homework/studies:** When tackling assignments involving model training or fine-tuning, keep in mind how pretraining establishes the foundation of general linguistic knowledge before task-specific alignment or fine-tuning takes place.
+
+Lecture 2
+
+--- trace ---
+[tool call]   glossary_make_quiz({'lecture': 2})
+[tool return] glossary_make_quiz -> {"lecture": 2, "question": "What does Pretraining mean?", "answer": "The initial stage of training a model to predict th…
+[usage] input 4,948 tokens / output 130 tokens / model responses 2

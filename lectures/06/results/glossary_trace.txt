@@ -1,0 +1,19 @@
+[server] glossary: starting with command (uv run python -m app.mcp_server)
+[model] gemini-3.5-flash-lite
+[tools] MCP servers (app/mcp_servers.json)
+In the AIE2026 course, the three homework levels are:
+
+1. **Basic**: Review the lecture content.
+2. **Implementation**: Write your own code.
+3. **Advanced**: Research and experimentation.
+
+Completing any one of these levels fulfills the homework requirement for that lecture, and as a rule, the homework is not graded.
+
+**Hint for your approach:** When tackling your homework, pick the level that best matches your current time and learning goals—whether that means simply reinforcing concepts by reviewing the slides, building out the code yourself, or diving deeper into experimentation!
+
+Lecture 1
+
+--- trace ---
+[tool call]   glossary_search_glossary({'query': 'homework levels'})
+[tool return] glossary_search_glossary -> [{"term": "3 homework levels", "lecture": 1, "definition": "The structure of AIE2026 homework. There are three levels: \…
+[usage] input 621 tokens / output 149 tokens / model responses 2
