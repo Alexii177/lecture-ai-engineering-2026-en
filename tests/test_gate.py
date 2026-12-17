@@ -105,3 +105,16 @@ def test_primary_citation_with_a_linked_translation():
     citation = 'Lecture 2 · Japanese source p. 52 · translated PDF p.75'
     match = gate.CITATION.search(citation)
     assert (int(match["lecture"]), int(match["page"])) == (2, 52)
+
+
+def test_cited_pages():
+    def valid(answer, retrieved):
+        return gate.check_answer(answer, ["search_materials"], [], 2, retrieved)["cited_pages"]
+
+    hits = {(2, 52)}
+    assert valid("Lecture 2 · PDF p.52", hits)
+    assert not valid("Lecture 2 · PDF p.99", hits)
+    assert not valid("Lecture 2 · PDF p.52, p.99", hits)
+    assert valid("Lecture 2 · translated PDF, p. 51, p. 52", hits | {(2, 51)})
+    assert not valid("Lecture 2 · PDF p.52 and Lecture 3 · PDF p.52", hits)
+    assert not valid("No citation", hits)
